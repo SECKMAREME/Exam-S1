@@ -1,0 +1,94 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    color: white;
+}
+
+.capture img{
+    background-color: black;
+    border-radius: 27px;
+    width: 280px;
+    padding: 4px;
+    position: relative;
+    border: none;
+    box-shadow: 10px;
+}
+.barre{
+    background-color: rgba(0, 0, 0, 0.838);
+    position: absolute;
+    bottom: 95%;
+    margin-left: 7%;
+    width: 92px;
+    height: 10px;
+    border-bottom-left-radius: 19px;
+    border-bottom-right-radius: 19px;
+    border: none;
+}
+.orange{
+    position: absolute;
+    top: 10px;
+    margin-left: 9px;
+}
+.Icone{
+    position: absolute;
+    top: 10px;
+    display: flex;
+    margin-left: 210px;
+    gap: 8px;
+}
+.date{
+    position: absolute;
+    top: 70px;
+    margin-left: 8%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 110%;
+}
+.heure{
+   position: absolute;
+    top: 90px;
+    margin-left: 4%; 
+    font-size: 500%;
+    /*backdrop-filter: blur(15px); */
+   -webkit-backdrop-filter: blur(15px);
+    color: rgba(255, 255, 255, 0.45);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.781) 0 0 20px rgba(255, 255, 255, 0.781);
+    font-weight: bold;
+}
+.fa-lightbulb{
+    position: absolute;
+    bottom: 70px;
+    margin-left: 2%; 
+    font-size: 150%;
+    border-radius: 50%;
+    padding: 12px;
+    color: whitesmoke;
+    background-color: rgba(23, 22, 22, 0.26);
+    border: none;
+    font-weight: bold;
+}
+.fa-camera{
+    position: absolute;
+    left: 55%;
+    bottom: 70px;
+    font-size: 150%;
+    border-radius: 50%;
+     padding: 12px;
+     color: whitesmoke;
+    background-color: rgba(23, 22, 22, 0.26);
+    border: none;
+    font-weight: bold;
+}
+hr{
+    position: absolute;
+    bottom: 45px;
+    width: 100px;
+    margin-left: 90px;
+    padding: 2px;
+    border-radius: 12px;
+    background-color: white;
+    border: none;
+}
